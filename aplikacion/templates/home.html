@@ -1,0 +1,80 @@
+{% extends "index.html" %}
+{% load static %}
+{% block title %} Home page | Coffee {% endblock %}
+{% block content %}
+<main>
+    <section class="hero">
+      <img src="images/slide1.jpg" class="hero-image" alt="Fresh coffee being served in the coffee shop">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="col-lg-7">
+          <p class="eyebrow">Freshly brewed, every day</p>
+          <h1>Good coffee.<br>Better moments.</h1>
+          <p class="hero-lead">Settle in, slow down, and enjoy carefully crafted coffee made from the finest beans.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-brand btn-lg" href="#menu">Explore menu</a>
+            <a class="btn btn-outline-light btn-lg" href="about.html">Our story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Made with care</p>
+          <h2>Our favorites</h2>
+        </div>
+        <div class="row g-4">
+          <article class="col-md-6 col-lg-4">
+            <div class="card feature-card h-100">
+              <img src="images/slide1.jpg" class="card-img-top" alt="Freshly prepared coffee">
+              <div class="card-body">
+                <span class="menu-tag">Signature</span>
+                <h3 class="card-title">House espresso</h3>
+                <p class="card-text">Rich, balanced and full of character, with notes of chocolate and caramel.</p>
+              </div>
+            </div>
+          </article>
+          <article class="col-md-6 col-lg-4">
+            <div class="card feature-card h-100">
+              <img src="images/slide1.jpg" class="card-img-top" alt="Coffee and baked goods">
+              <div class="card-body">
+                <span class="menu-tag">Classic</span>
+                <h3 class="card-title">Barista latte</h3>
+                <p class="card-text">Smooth espresso finished with silky milk and our signature rosetta.</p>
+              </div>
+            </div>
+          </article>
+          <article class="col-md-6 col-lg-4">
+            <div class="card feature-card h-100">
+              <img src="images/slide1.jpg" class="card-img-top" alt="Coffee served at the counter">
+              <div class="card-body">
+                <span class="menu-tag">Fresh</span>
+                <h3 class="card-title">Seasonal brew</h3>
+                <p class="card-text">A rotating selection of carefully sourced beans, prepared just for you.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <p class="eyebrow">Come say hello</p>
+            <h2>Your favorite table is waiting.</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a class="btn btn-light btn-lg" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  {% endblock %}
+ 
